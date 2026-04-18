@@ -1,0 +1,10 @@
+﻿  Source1.cpp
+  stdafx.cpp
+  Win32Application.cpp
+C:\Users\Chubba\source\repos\LearningC\HelloWorld\stdafx.h(28,10): error C1083: Cannot open include file: 'd3dx12.h': No such file or directory
+  (compiling source file 'stdafx.cpp')
+  
+C:\Users\Chubba\source\repos\LearningC\HelloWorld\stdafx.h(28,10): error C1083: Cannot open include file: 'd3dx12.h': No such file or directory
+  (compiling source file 'Win32Application.cpp')
+  
+  Generating Code...
